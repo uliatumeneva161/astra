@@ -1,0 +1,603 @@
+{
+ "year": 2027,
+ "month": 1,
+ "tz": "America/New_York",
+ "days": [
+  {
+   "date": "2027-01-01",
+   "weekday": "Fri",
+   "moon": "scorpio",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "scorpio",
+   "moonLonNoon": 213.51,
+   "illum": 31,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-01T10:16Z",
+    "dateET": "2027-01-01",
+    "timeET": "5:16 AM",
+    "sign": "scorpio"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Sat",
+   "moon": "scorpio",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "scorpio",
+   "moonLonNoon": 225.85,
+   "illum": 22,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sun",
+   "moon": "scorpio",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "scorpio",
+   "moonLonNoon": 238.01,
+   "illum": 15,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-03T20:57Z",
+    "dateET": "2027-01-03",
+    "timeET": "3:57 PM",
+    "sign": "sagittarius"
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Mon",
+   "moon": "sagittarius",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "sagittarius",
+   "moonLonNoon": 250.03,
+   "illum": 9,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "moon": "sagittarius",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "sagittarius",
+   "moonLonNoon": 261.95,
+   "illum": 4,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "moon": "capricorn",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "capricorn",
+   "moonLonNoon": 273.8,
+   "illum": 1,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-06T09:17Z",
+    "dateET": "2027-01-06",
+    "timeET": "4:17 AM",
+    "sign": "capricorn"
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "moon": "capricorn",
+   "phaseName": "New Moon",
+   "phaseExact": {
+    "phase": "new",
+    "utc": "2027-01-07T20:24Z",
+    "dateET": "2027-01-07",
+    "timeET": "3:24 PM",
+    "moonSign": "capricorn"
+   },
+   "moonSignNoonET": "capricorn",
+   "moonLonNoon": 285.62,
+   "illum": 0,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "moon": "capricorn",
+   "phaseName": "Waxing Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "capricorn",
+   "moonLonNoon": 297.44,
+   "illum": 1,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-08T22:11Z",
+    "dateET": "2027-01-08",
+    "timeET": "5:11 PM",
+    "sign": "aquarius"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "moon": "aquarius",
+   "phaseName": "Waxing Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "aquarius",
+   "moonLonNoon": 309.29,
+   "illum": 3,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "Sun",
+   "moon": "aquarius",
+   "phaseName": "Waxing Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "aquarius",
+   "moonLonNoon": 321.2,
+   "illum": 7,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "Mon",
+   "moon": "pisces",
+   "phaseName": "Waxing Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "pisces",
+   "moonLonNoon": 333.22,
+   "illum": 13,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-11T10:36Z",
+    "dateET": "2027-01-11",
+    "timeET": "5:36 AM",
+    "sign": "pisces"
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "moon": "pisces",
+   "phaseName": "Waxing Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "pisces",
+   "moonLonNoon": 345.39,
+   "illum": 20,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-13",
+   "weekday": "Wed",
+   "moon": "pisces",
+   "phaseName": "Waxing Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "pisces",
+   "moonLonNoon": 357.79,
+   "illum": 29,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-13T21:13Z",
+    "dateET": "2027-01-13",
+    "timeET": "4:13 PM",
+    "sign": "aries"
+   }
+  },
+  {
+   "date": "2027-01-14",
+   "weekday": "Thu",
+   "moon": "aries",
+   "phaseName": "Waxing Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "aries",
+   "moonLonNoon": 10.46,
+   "illum": 38,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-15",
+   "weekday": "Fri",
+   "moon": "aries",
+   "phaseName": "First Quarter Moon",
+   "phaseExact": {
+    "phase": "first_quarter",
+    "utc": "2027-01-15T20:34Z",
+    "dateET": "2027-01-15",
+    "timeET": "3:34 PM",
+    "moonSign": "aries"
+   },
+   "moonSignNoonET": "aries",
+   "moonLonNoon": 23.49,
+   "illum": 49,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-16T04:44Z",
+    "dateET": "2027-01-15",
+    "timeET": "11:44 PM",
+    "sign": "taurus"
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "weekday": "Sat",
+   "moon": "taurus",
+   "phaseName": "Waxing Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "taurus",
+   "moonLonNoon": 36.92,
+   "illum": 59,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-17",
+   "weekday": "Sun",
+   "moon": "taurus",
+   "phaseName": "Waxing Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "taurus",
+   "moonLonNoon": 50.78,
+   "illum": 70,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-18",
+   "weekday": "Mon",
+   "moon": "gemini",
+   "phaseName": "Waxing Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "gemini",
+   "moonLonNoon": 65.09,
+   "illum": 80,
+   "sunSign": "capricorn",
+   "ingress": {
+    "utc": "2027-01-18T08:33Z",
+    "dateET": "2027-01-18",
+    "timeET": "3:33 AM",
+    "sign": "gemini"
+   }
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "moon": "gemini",
+   "phaseName": "Waxing Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "gemini",
+   "moonLonNoon": 79.79,
+   "illum": 88,
+   "sunSign": "capricorn",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-20",
+   "weekday": "Wed",
+   "moon": "cancer",
+   "phaseName": "Waxing Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "cancer",
+   "moonLonNoon": 94.81,
+   "illum": 95,
+   "sunSign": "aquarius",
+   "ingress": {
+    "utc": "2027-01-20T09:21Z",
+    "dateET": "2027-01-20",
+    "timeET": "4:21 AM",
+    "sign": "cancer"
+   }
+  },
+  {
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "moon": "cancer",
+   "phaseName": "Waxing Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "cancer",
+   "moonLonNoon": 110.01,
+   "illum": 99,
+   "sunSign": "aquarius",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-22",
+   "weekday": "Fri",
+   "moon": "leo",
+   "phaseName": "Full Moon",
+   "phaseExact": {
+    "phase": "full",
+    "utc": "2027-01-22T12:17Z",
+    "dateET": "2027-01-22",
+    "timeET": "7:17 AM",
+    "moonSign": "leo"
+   },
+   "moonSignNoonET": "leo",
+   "moonLonNoon": 125.21,
+   "illum": 100,
+   "sunSign": "aquarius",
+   "ingress": {
+    "utc": "2027-01-22T08:45Z",
+    "dateET": "2027-01-22",
+    "timeET": "3:45 AM",
+    "sign": "leo"
+   }
+  },
+  {
+   "date": "2027-01-23",
+   "weekday": "Sat",
+   "moon": "leo",
+   "phaseName": "Waning Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "leo",
+   "moonLonNoon": 140.27,
+   "illum": 98,
+   "sunSign": "aquarius",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-24",
+   "weekday": "Sun",
+   "moon": "virgo",
+   "phaseName": "Waning Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "virgo",
+   "moonLonNoon": 155.03,
+   "illum": 93,
+   "sunSign": "aquarius",
+   "ingress": {
+    "utc": "2027-01-24T08:45Z",
+    "dateET": "2027-01-24",
+    "timeET": "3:45 AM",
+    "sign": "virgo"
+   }
+  },
+  {
+   "date": "2027-01-25",
+   "weekday": "Mon",
+   "moon": "virgo",
+   "phaseName": "Waning Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "virgo",
+   "moonLonNoon": 169.4,
+   "illum": 86,
+   "sunSign": "aquarius",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-26",
+   "weekday": "Tue",
+   "moon": "libra",
+   "phaseName": "Waning Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "libra",
+   "moonLonNoon": 183.32,
+   "illum": 77,
+   "sunSign": "aquarius",
+   "ingress": {
+    "utc": "2027-01-26T11:12Z",
+    "dateET": "2027-01-26",
+    "timeET": "6:12 AM",
+    "sign": "libra"
+   }
+  },
+  {
+   "date": "2027-01-27",
+   "weekday": "Wed",
+   "moon": "libra",
+   "phaseName": "Waning Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "libra",
+   "moonLonNoon": 196.78,
+   "illum": 68,
+   "sunSign": "aquarius",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-28",
+   "weekday": "Thu",
+   "moon": "scorpio",
+   "phaseName": "Waning Gibbous",
+   "phaseExact": null,
+   "moonSignNoonET": "libra",
+   "moonLonNoon": 209.81,
+   "illum": 58,
+   "sunSign": "aquarius",
+   "ingress": {
+    "utc": "2027-01-28T17:21Z",
+    "dateET": "2027-01-28",
+    "timeET": "12:21 PM",
+    "sign": "scorpio"
+   }
+  },
+  {
+   "date": "2027-01-29",
+   "weekday": "Fri",
+   "moon": "scorpio",
+   "phaseName": "Last Quarter Moon",
+   "phaseExact": {
+    "phase": "last_quarter",
+    "utc": "2027-01-29T10:55Z",
+    "dateET": "2027-01-29",
+    "timeET": "5:55 AM",
+    "moonSign": "scorpio"
+   },
+   "moonSignNoonET": "scorpio",
+   "moonLonNoon": 222.46,
+   "illum": 48,
+   "sunSign": "aquarius",
+   "ingress": null
+  },
+  {
+   "date": "2027-01-30",
+   "weekday": "Sat",
+   "moon": "scorpio",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "scorpio",
+   "moonLonNoon": 234.81,
+   "illum": 38,
+   "sunSign": "aquarius",
+   "ingress": {
+    "utc": "2027-01-31T03:13Z",
+    "dateET": "2027-01-30",
+    "timeET": "10:13 PM",
+    "sign": "sagittarius"
+   }
+  },
+  {
+   "date": "2027-01-31",
+   "weekday": "Sun",
+   "moon": "sagittarius",
+   "phaseName": "Waning Crescent",
+   "phaseExact": null,
+   "moonSignNoonET": "sagittarius",
+   "moonLonNoon": 246.92,
+   "illum": 29,
+   "sunSign": "aquarius",
+   "ingress": null
+  }
+ ],
+ "moonIngresses": [
+  {
+   "utc": "2027-01-01T10:16Z",
+   "dateET": "2027-01-01",
+   "timeET": "5:16 AM",
+   "sign": "scorpio"
+  },
+  {
+   "utc": "2027-01-03T20:57Z",
+   "dateET": "2027-01-03",
+   "timeET": "3:57 PM",
+   "sign": "sagittarius"
+  },
+  {
+   "utc": "2027-01-06T09:17Z",
+   "dateET": "2027-01-06",
+   "timeET": "4:17 AM",
+   "sign": "capricorn"
+  },
+  {
+   "utc": "2027-01-08T22:11Z",
+   "dateET": "2027-01-08",
+   "timeET": "5:11 PM",
+   "sign": "aquarius"
+  },
+  {
+   "utc": "2027-01-11T10:36Z",
+   "dateET": "2027-01-11",
+   "timeET": "5:36 AM",
+   "sign": "pisces"
+  },
+  {
+   "utc": "2027-01-13T21:13Z",
+   "dateET": "2027-01-13",
+   "timeET": "4:13 PM",
+   "sign": "aries"
+  },
+  {
+   "utc": "2027-01-16T04:44Z",
+   "dateET": "2027-01-15",
+   "timeET": "11:44 PM",
+   "sign": "taurus"
+  },
+  {
+   "utc": "2027-01-18T08:33Z",
+   "dateET": "2027-01-18",
+   "timeET": "3:33 AM",
+   "sign": "gemini"
+  },
+  {
+   "utc": "2027-01-20T09:21Z",
+   "dateET": "2027-01-20",
+   "timeET": "4:21 AM",
+   "sign": "cancer"
+  },
+  {
+   "utc": "2027-01-22T08:45Z",
+   "dateET": "2027-01-22",
+   "timeET": "3:45 AM",
+   "sign": "leo"
+  },
+  {
+   "utc": "2027-01-24T08:45Z",
+   "dateET": "2027-01-24",
+   "timeET": "3:45 AM",
+   "sign": "virgo"
+  },
+  {
+   "utc": "2027-01-26T11:12Z",
+   "dateET": "2027-01-26",
+   "timeET": "6:12 AM",
+   "sign": "libra"
+  },
+  {
+   "utc": "2027-01-28T17:21Z",
+   "dateET": "2027-01-28",
+   "timeET": "12:21 PM",
+   "sign": "scorpio"
+  },
+  {
+   "utc": "2027-01-31T03:13Z",
+   "dateET": "2027-01-30",
+   "timeET": "10:13 PM",
+   "sign": "sagittarius"
+  }
+ ],
+ "phases": [
+  {
+   "phase": "new",
+   "utc": "2027-01-07T20:24Z",
+   "dateET": "2027-01-07",
+   "timeET": "3:24 PM",
+   "moonSign": "capricorn"
+  },
+  {
+   "phase": "first_quarter",
+   "utc": "2027-01-15T20:34Z",
+   "dateET": "2027-01-15",
+   "timeET": "3:34 PM",
+   "moonSign": "aries"
+  },
+  {
+   "phase": "full",
+   "utc": "2027-01-22T12:17Z",
+   "dateET": "2027-01-22",
+   "timeET": "7:17 AM",
+   "moonSign": "leo"
+  },
+  {
+   "phase": "last_quarter",
+   "utc": "2027-01-29T10:55Z",
+   "dateET": "2027-01-29",
+   "timeET": "5:55 AM",
+   "moonSign": "scorpio"
+  }
+ ],
+ "sunIngress": {
+  "utc": "2027-01-20T07:26Z",
+  "dateET": "2027-01-20",
+  "timeET": "2:26 AM",
+  "sign": "aquarius",
+  "from": "capricorn"
+ },
+ "perihelion": {
+  "utc": "2027-01-02T23:20Z",
+  "dateET": "2027-01-02",
+  "timeET": "6:20 PM",
+  "au": 0.983333,
+  "millionMiles": 91.4
+ }
+}

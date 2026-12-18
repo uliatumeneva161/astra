@@ -1,0 +1,44 @@
+SUBJECT LINE RECOMMENDATION: Three cards are face down. One is yours this week
+PREHEADER RECOMMENDATION: A new deck every Monday. Tap one card and see what your week is asking for.
+
+SUBJECT LINE OPTIONS:
+1. Three cards are face down. One is yours this week
+2. Your card for the week is waiting
+3. Pick one card. It takes ten seconds
+
+WHEN TO SEND: Any Monday or Tuesday in January (a new deck opens every Monday).
+
+===============================================
+THEDAILYHOROSCOPE4U
+Your daily cosmic check-in for mood, love, timing, and small decisions.
+===============================================
+
+THREE CARDS. ONE IS YOURS THIS WEEK.
+
+We laid out three cards for the week ahead. They are face down, and they stay that way until you choose.
+
+Pick the one that pulls at you. No overthinking. You get one small focus for the week and one thing to try before Sunday.
+
+A new deck arrives every Monday, so this week's cards are only here for a few days.
+
+Turn Over My Card:
+https://thedailyhoroscope4u.com/?go=card&utm_source=newsletter&utm_medium=email&utm_campaign=january_soft_start&utm_content=click1_week_card&utm_mirror=reflect
+
+P.S. It is free, it takes about ten seconds, and there is nothing to sign up for.
+
+>> Reply with your sign and tell us what you got. We read every message.
+
+===============================================
+THEDAILYHOROSCOPE4U
+
+You are receiving this because you subscribed to TheDailyHoroscope4U.com updates.
+Reply to this email anytime. We read every message and use replies to shape future readings.
+
+Website: https://thedailyhoroscope4u.com/
+{{sender_legal_name}}
+{{physical_address}}
+
+Unsubscribe: {{unsubscribe_link}}
+Manage preferences: {{manage_preferences_link}}
+View in browser: {{view_in_browser_url}}
+===============================================

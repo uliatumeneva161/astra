@@ -1,0 +1,370 @@
+{
+  "id": "2027-01",
+  "year": 2027,
+  "month": 1,
+  "monthName": "January",
+  "slug": "january",
+  "campaign": "january_soft_start",
+  "theme": {
+    "kicker": "January Cosmic Check-In",
+    "title": "Your January Soft Start",
+    "subhead": "A gentle horoscope for a month that asks for too much, too fast.",
+    "metaDescription": "Your January 2027 horoscope: a new reading for every sign each day, a weekly card, love weather for any two signs, and a gentle roast. Warm, practical, free."
+  },
+  "hero": {
+    "paragraphs": [
+      "January arrives with a clean calendar and a loud to-do list. New year, new goals, new you. And somewhere under all of it, a tired person who just got through December.",
+      "So this month we are doing it differently. No overhaul. No pressure. One honest check-in each day, and one small step that actually fits your life."
+    ],
+    "pull": "You do not need a new you. You need one small beginning that you can keep.",
+    "reply": "start, rest, love, money, or peace",
+    "replyNote": "We will shape the next readings around your answer."
+  },
+  "weather": {
+    "label": "Sun, Moon, Timing",
+    "title": "The January Cosmic Weather",
+    "paragraphs": [
+      "January moves through the steady focus of Capricorn season into the fresh air of Aquarius season on January 20. First comes the urge to plan, tidy, and get serious. Later the mood loosens, and new ideas feel easier to try.",
+      "The Moon gives the month its rhythm. The New Moon in Capricorn on January 7 is the real fresh start, a kinder day to begin than January 1. The Full Moon in Leo on January 22 turns the warmth up and asks what your heart has been waiting to say.",
+      "Begin small, keep it warm. That is most of what January is asking."
+    ],
+    "reply": "does January feel like a fresh start or a slow thaw for you?"
+  },
+  "focus": {
+    "label": "Choose Your Path",
+    "title": "Pick Your January Focus",
+    "intro": "A new year pulls you in every direction at once. Pick the one that would make this month feel lighter, and reply with its keyword.",
+    "cards": [
+      { "glyph": "&#10022;", "title": "Small Beginnings", "text": "The New Moon on January 7 favors one small start over ten big promises.", "keyword": "START", "tail": "for simple first-step ideas." },
+      { "glyph": "&#9789;", "title": "Rest & Recovery", "text": "December took more than it gave back.", "keyword": "REST", "tail": "for gentle recharge and boundary notes." },
+      { "glyph": "&#9825;", "title": "Love & Warmth", "text": "Cold month, warm people. Small steady gestures matter more than grand ones now.", "keyword": "LOVE", "tail": "for more relationship guidance." },
+      { "glyph": "&#9788;", "title": "Money & Planning", "text": "A calm look at the numbers beats a harsh budget.", "keyword": "MONEY", "tail": "for money mood and timing notes." }
+    ]
+  },
+  "signs": {
+    "aries": "You want to sprint into the year. January rewards a steadier pace at work and one clear target. Pick the goal that matters most and give it your first hour. Reminder: a slow start is still a start.",
+    "taurus": "Your world wants to get a little bigger this month. Sign up for one thing that teaches you something new. Reminder: you are allowed to change your mind about what you want.",
+    "gemini": "January brings up what you share with others: money, trust, and time. Have one honest conversation about a shared plan. Reminder: clear is kinder than vague.",
+    "cancer": "Relationships take center stage. One person needs your attention more than your to-do list does. Give them an unhurried hour. Reminder: you can be close and still keep your own room.",
+    "leo": "Daily habits are your theme, and the Full Moon on the 22nd is in your sign. Choose one routine that makes mornings easier. Reminder: you shine longer when you are rested.",
+    "virgo": "Joy is on your list this month, even if you did not put it there. Plan one thing that is only for fun. Reminder: not everything has to be useful to be worth it.",
+    "libra": "Home is your reset button. Clear one corner, one drawer, or one evening. Reminder: peace at home makes every other decision easier.",
+    "scorpio": "Words carry weight now. Send the message you keep drafting in your head. Reminder: short and honest beats long and perfect.",
+    "sagittarius": "Money and self-worth share a room this month. Look at one number you have been avoiding. Reminder: knowing is lighter than guessing.",
+    "capricorn": "This is your season, and the New Moon on the 7th is in your sign. Set one intention about how you want to feel. Reminder: you are more than what you get done.",
+    "aquarius": "The first weeks ask for quiet before your season begins on the 20th. Finish one old thing and let it go. Reminder: rest is how the next idea finds you.",
+    "pisces": "Friends and hopes are lit up for you. Reach out to someone who makes the future feel possible. Reminder: you do not have to carry a dream alone."
+  },
+  "love": {
+    "title": "January Love Note",
+    "paragraphs": [
+      "January love is quieter than December love. The gifts are put away, and what is left is the everyday: who checks in, who warms up the car, who remembers how you take your coffee.",
+      "Whether you are single, dating, married, healing, or unsure, notice what you want more of. Sometimes it is warmth. Sometimes honesty. Sometimes patience, and sometimes simple fun."
+    ],
+    "reply": "warmth, honesty, patience, or fun"
+  },
+  "money": {
+    "title": "Money & Timing Note",
+    "paragraphs": [
+      "January money has a morning-after feeling. The holiday statements arrive, and so does the urge to fix everything at once. Your money mood this month likes a calm look more than a strict plan.",
+      "Small action: open one statement you have been avoiding, read it once, and write down a single next step. One clear step is calmer than a perfect budget."
+    ],
+    "replyKeyword": "MONEY",
+    "replyTail": "if you want more money mood and timing notes this winter."
+  },
+  "energy": {
+    "label": "Energy & Warmth",
+    "title": "Your January Energy Reset",
+    "paragraphs": [
+      "Short days and cold mornings can run your energy low without warning. Your body mood this month likes light, warmth, and earlier nights more than a hard new routine.",
+      "Small action: step outside for five minutes of daylight before noon, and let one evening this week end thirty minutes early."
+    ],
+    "replyKeyword": "ENERGY",
+    "replyTail": "if you want more rest, warmth, and body-kindness notes."
+  },
+  "ritual": {
+    "title": "A 3-Minute January Ritual",
+    "intro": "A soft start for a new month. Do it once today, wherever you are.",
+    "steps": [
+      "Sit somewhere warm and put both feet on the floor.",
+      "Take three slow breaths.",
+      "Ask: \"What is one thing I want to begin, gently?\"",
+      "Name the smallest first step. Make it smaller than you think it should be.",
+      "Do that step today, or put it at the top of tomorrow's list."
+    ],
+    "replyKeyword": "RITUAL",
+    "replyTail": "if you want more monthly rituals in your inbox."
+  },
+  "vote": {
+    "label": "Your Vote Shapes January",
+    "options": ["Daily horoscope", "Love and compatibility", "Rest and boundaries", "Money planning", "New Moon rituals", "Winter self-care"]
+  },
+  "smile": {
+    "title": "Your January Smile",
+    "question": "Why did Capricorn finish every New Year's resolution by January 2?",
+    "answer": "Because the planning started in October, and honestly, the rest of us were never going to catch up."
+  },
+  "newsletter": {
+    "subject": "Your January soft start is here",
+    "preheader": "A gentle horoscope for a month that asks for too much, too fast. Begin with one small step.",
+    "subjectOptions": [
+      "Your January soft start is here",
+      "The real fresh start is not January 1",
+      "A gentler horoscope for a loud new year",
+      "January is asking one small question",
+      "Before the resolutions, read this",
+      "What January wants your sign to begin",
+      "A soft start for a hard month",
+      "Your first cosmic check-in of 2027"
+    ],
+    "preheaderOptions": [
+      "A gentle horoscope for a month that asks for too much, too fast. Begin with one small step.",
+      "The New Moon on January 7 is a kinder day to begin. Here is what your sign can start.",
+      "No overhaul this year. One honest check-in a day, and one step that fits your life.",
+      "Read your January theme, then reply with the one area you want guidance on.",
+      "You do not need a new you. You need one small beginning you can keep."
+    ],
+    "cardTeaser": {
+      "label": "New This Month",
+      "title": "Pick Your Card for the Week",
+      "text": "Three cards, face down. Pick the one that pulls at you and get one small focus for the week. A new deck arrives every Monday."
+    },
+    "buttons": {
+      "hero": "Read Today's Horoscope",
+      "signs": "Open My Sign's Daily Reading",
+      "love": "Check Our Love Weather",
+      "ritual": "Start the 3-Minute Timer",
+      "roast": "Roast My Sign",
+      "card": "Turn Over My Card",
+      "cta": "Check Today's Horoscope"
+    }
+  },
+  "weeks": [
+    {
+      "theme": "Begin small",
+      "gesture": "Send a first message of the year that asks for nothing. Just: thinking of you.",
+      "cards": [
+        { "name": "The Blank Page", "line": "Nothing is written yet, and that is the gift.", "meaning": "You do not have to fill the year in one sitting. This card favors one clear line over a full plan.", "try": "Write one sentence about how you want this month to feel. Not what you want to do. How you want to feel." },
+        { "name": "The Warm Cup", "line": "Comfort first, then courage.", "meaning": "You have been running on empty since the holidays. This card says the brave thing this week is to refill before you give more.", "try": "Have one unhurried hot drink a day with your phone in another room." },
+        { "name": "The Open Door", "line": "It is easier to walk into than you think.", "meaning": "Something you have been circling does not need a big decision. It needs you to step through and look around.", "try": "Take the first tiny step on one thing you have been putting off. Five minutes counts." }
+      ]
+    },
+    {
+      "theme": "Plant one thing",
+      "gesture": "Start one tiny habit for two: a walk, a coffee, or a show you only watch together.",
+      "cards": [
+        { "name": "The Seed", "line": "Small now, real later.", "meaning": "The New Moon on the 7th favors quiet beginnings. What you start small this week has room to grow at its own speed.", "try": "Start one thing so small it feels almost silly. Do it on or after Thursday." },
+        { "name": "The Lantern", "line": "You only need to see the next step.", "meaning": "You are waiting to feel sure before you move. This card says a little light is enough for a little step.", "try": "Name the very next step on one worry, and do only that." },
+        { "name": "The Compass", "line": "Choose a direction, not a destination.", "meaning": "You do not need the whole map this week. You need to know which way feels like yours.", "try": "Finish this sentence and keep it where you can see it: This month, I am moving toward..." }
+      ]
+    },
+    {
+      "theme": "Keep going gently",
+      "gesture": "Go back to one small misunderstanding and ask: can we try that again?",
+      "cards": [
+        { "name": "The Slow River", "line": "Steady gets there.", "meaning": "The rush of the new year is fading, and that is good news. What moves slowly this week keeps moving.", "try": "Pick one goal and do a smaller version of it three days in a row." },
+        { "name": "The Mended Cup", "line": "Repair is its own kind of new.", "meaning": "Something does not need replacing. It needs a second, kinder try.", "try": "Go back to one thing that went sideways, a talk, a habit, or a plan, and try it again more gently." },
+        { "name": "The Steady Flame", "line": "Keep it lit, keep it small.", "meaning": "Your energy is worth protecting this week. A small flame that lasts beats a blaze that is gone by Wednesday.", "try": "Say no to one thing so you can say a real yes to another." }
+      ]
+    },
+    {
+      "theme": "Warm up",
+      "gesture": "Say the compliment out loud. The Full Moon in Leo on the 22nd is on your side.",
+      "cards": [
+        { "name": "The Open Window", "line": "Let some new air in.", "meaning": "The Sun moves into Aquarius on the 20th and the mood lightens. A fresh idea or a different point of view is good for you now.", "try": "Do one ordinary thing a new way: a new route, a new recipe, or a new question." },
+        { "name": "The Full Moon", "line": "Say the warm thing out loud.", "meaning": "Friday's Full Moon in Leo is the warmest light of the month. Something you feel is ready to be said.", "try": "Give one sincere compliment or thank-you that you would normally keep to yourself." },
+        { "name": "The Bright Scarf", "line": "Be a little more visible.", "meaning": "You have been keeping your head down. This card invites a small splash of color, in what you wear or in what you say.", "try": "Wear, share, or say one thing this week that feels more like you." }
+      ]
+    },
+    {
+      "theme": "Clear and carry",
+      "gesture": "Thank them for one specific thing they did this month.",
+      "cards": [
+        { "name": "The Light Bag", "line": "Carry less into February.", "meaning": "The month is closing, and not everything has to come with you. This card favors setting one thing down.", "try": "Drop one task, one worry, or one should from your list. On purpose." },
+        { "name": "The Kept Promise", "line": "Small promises count most.", "meaning": "The big resolutions matter less than the little thing you actually did. Trust in yourself is built in inches.", "try": "Keep one tiny promise to yourself every day until Sunday. Tiny is the point." },
+        { "name": "The Next Page", "line": "Turn it gently.", "meaning": "January taught you something, even if it was only what you do not want. That is enough to begin February with.", "try": "Write down one thing January showed you, and one thing you want to keep doing." }
+      ]
+    }
+  ],
+  "lovePairs": {
+    "fire-fire": { "weather": "Bright and gusty", "text": "Two fire signs make their own heat. It is exciting, fast, and now and then a little too much of a good thing. The spark is rarely the problem. Taking turns is.", "helps": "taking turns" },
+    "earth-fire": { "weather": "Sun on frozen ground", "text": "One of you wants to move, and the other wants to be sure. It can feel like a mismatch, but this is how warm things get built to last. Fire brings the spark, and earth keeps it burning.", "helps": "a shared plan with room to play" },
+    "air-fire": { "weather": "Warm with a lively breeze", "text": "Air feeds fire, and it shows. You make each other bolder, funnier, and more talkative. The only risk is all spark and no landing.", "helps": "finishing one thing together" },
+    "fire-water": { "weather": "Steam rising", "text": "Big feelings on both sides, shown in very different ways. One of you flares up, and the other goes quiet. When you slow down enough to hear each other, this is one of the warmest pairs there is.", "helps": "slowing down before you answer" },
+    "earth-earth": { "weather": "Still and clear", "text": "Steady, loyal, and comfortable. You build well together and rarely surprise each other, which is both the gift and the catch.", "helps": "one unplanned evening" },
+    "air-earth": { "weather": "Crisp with shifting clouds", "text": "One of you lives in what is, and the other in what could be. Each of you sees what the other misses. It works when the ideas get a schedule and the schedule gets a few new ideas.", "helps": "curiosity about how the other one thinks" },
+    "earth-water": { "weather": "Soft rain on good soil", "text": "A naturally nourishing pair. Water brings the feeling, earth brings the safety, and both of you relax. The only risk is getting so cozy that nothing gets said.", "helps": "saying the nice thing out loud" },
+    "air-air": { "weather": "Light and breezy", "text": "There is so much to talk about. You can spend hours in conversation and never run out. Feelings sometimes get discussed more than they get felt.", "helps": "less talking, more doing something together" },
+    "air-water": { "weather": "Mist over the lake", "text": "One of you thinks it through, and the other feels it through. You can miss each other in the fog, and then suddenly see each other very clearly. Curiosity is the bridge.", "helps": "asking, not guessing" },
+    "water-water": { "weather": "Deep and calm, with tides", "text": "You understand each other without many words. Moods rise and fall together, which is lovely on good days and heavy on hard ones.", "helps": "a little fresh air and a good laugh" }
+  },
+  "sameSignNote": "Same sign, double dose. You see your best qualities and your most stubborn habits in each other.",
+  "roast": {
+    "aries": [
+      "Aries made a New Year's resolution to be more patient. Results were expected immediately.",
+      "Aries doesn't hold grudges. That would require remembering what happened ten minutes ago.",
+      "Aries read the first line of the instructions and felt that was plenty.",
+      "Aries is not arguing. Aries is explaining, loudly, why Aries is right.",
+      "Aries started three projects this month. Finishing them is February's problem."
+    ],
+    "taurus": [
+      "Taurus plans to try something new this year. Probably a different flavor of the same snack.",
+      "Taurus isn't stubborn. Taurus simply made up their mind in 2009 and sees no reason to revisit it.",
+      "Taurus has a favorite blanket, a favorite mug, and a favorite spot on the couch. Do not sit there.",
+      "Taurus heard that change is good and asked to see some references.",
+      "Taurus is moving at their own pace. It's a lovely pace. You could measure it with a calendar."
+    ],
+    "gemini": [
+      "Gemini has 47 tabs open, three group chats going, and a strong feeling they forgot something.",
+      "Gemini made two resolutions this year. One for each opinion.",
+      "Gemini isn't late. Gemini was having a fascinating conversation with a stranger on the way.",
+      "Gemini fully intends to text you back, right after replying to the message they only imagined sending.",
+      "Gemini changed their mind. Again. It looks great on them."
+    ],
+    "cancer": [
+      "Cancer remembers what you said in 2014. And how you said it.",
+      "Cancer isn't being quiet. Cancer is waiting for you to notice that something is wrong.",
+      "Cancer packed snacks for a ten-minute drive. Just in case anyone gets hungry. Or sad.",
+      "Cancer said \"I'm fine\" in a tone that has its own weather system.",
+      "Cancer kept the birthday card you gave them eleven years ago. It's in the drawer with the others."
+    ],
+    "leo": [
+      "Leo doesn't need attention. Leo simply notices, in great detail, when there isn't any.",
+      "Leo took 40 photos and is now choosing the one where they look effortlessly natural.",
+      "Leo walked into the room and was a little surprised there was no applause.",
+      "Leo gave you a compliment and is now waiting patiently for the return shipment.",
+      "Leo isn't dramatic. Leo is giving the story the production value it deserves."
+    ],
+    "virgo": [
+      "Virgo reorganized the junk drawer. It is now simply called the drawer.",
+      "Virgo is sure there's a typo in this sentence. There isn't. Virgo is checking again.",
+      "Virgo made a list of ways to relax. It's color coded and slightly behind schedule.",
+      "Virgo isn't criticizing. Virgo is offering a few helpful notes, numbered, with sources.",
+      "Virgo loaded the dishwasher correctly. Yes, there is a correct way. Virgo can show you."
+    ],
+    "libra": [
+      "Libra is still deciding where to eat. The reservation was for last Tuesday.",
+      "Libra can see both sides of every argument, including the one about whose turn it is to choose.",
+      "Libra said \"whatever you want is fine\" and did not mean it at all.",
+      "Libra bought it in both colors, to be fair to the colors.",
+      "Libra promises an answer once the pros, the cons, and the vibes have all been weighed."
+    ],
+    "scorpio": [
+      "Scorpio already knows your secret. Scorpio is just waiting to see how long you take to mention it.",
+      "Scorpio said \"no worries\" and then quietly filed it under worries.",
+      "Scorpio doesn't do small talk. Scorpio would like to know your deepest fear, and then maybe the weather.",
+      "Scorpio isn't staring. Scorpio is gathering information.",
+      "Scorpio forgave you. The file is closed. It is also kept somewhere safe, just in case."
+    ],
+    "sagittarius": [
+      "Sagittarius booked a trip instead of answering the email.",
+      "Sagittarius is brutally honest. The brutal part was optional, but here we are.",
+      "Sagittarius committed to plans for Saturday and is already feeling a little trapped.",
+      "Sagittarius gave you life advice you didn't ask for. It was annoyingly good.",
+      "Sagittarius isn't lost. Sagittarius is exploring a route nobody recommended."
+    ],
+    "capricorn": [
+      "Capricorn took a day off and used it to get ahead on work.",
+      "Capricorn's idea of a wild night is finishing the to-do list early and starting tomorrow's.",
+      "Capricorn was born 40 years old and has been getting younger ever since.",
+      "Capricorn doesn't have hobbies. Capricorn has side projects with quarterly goals.",
+      "Capricorn relaxed once. It was fine. It's on the calendar again for 2029."
+    ],
+    "aquarius": [
+      "Aquarius loves humanity. It's people they need a little space from.",
+      "Aquarius liked it before it was popular and is happy to explain this to you in detail.",
+      "Aquarius isn't ignoring your text. Aquarius is thinking about the future of society.",
+      "Aquarius did it differently on purpose. The regular way was right there.",
+      "Aquarius has a theory about that. It's long. Get comfortable."
+    ],
+    "pisces": [
+      "Pisces isn't late. Pisces was on time in a slightly different dimension.",
+      "Pisces cried at a commercial for car insurance. It was a really good commercial.",
+      "Pisces said \"I had the strangest dream\" and then described all of it. All of it.",
+      "Pisces lost their keys while holding them and thinking about the ocean.",
+      "Pisces absorbed your bad mood by accident and is now carrying it around like a souvenir."
+    ]
+  },
+  "kind": {
+    "aries": "The truth: nobody gets things moving like you do. When you believe in something, the rest of us find our courage.",
+    "taurus": "The truth: you are the calm in every room. People feel safer, better fed, and more at home around you.",
+    "gemini": "The truth: you make every room more interesting. Your curiosity is a gift, and your texts are the best ones.",
+    "cancer": "The truth: nobody loves harder or remembers better. Being cared for by you is one of the nicest things that can happen to a person.",
+    "leo": "The truth: your warmth is real, and it is generous. You make people feel like the best version of themselves.",
+    "virgo": "The truth: you notice what everyone else misses, and you quietly fix it. Life works better with you in it.",
+    "libra": "The truth: you make things fairer, prettier, and more peaceful. People feel heard around you, and that is rare.",
+    "scorpio": "The truth: your loyalty runs deeper than most people ever get to see. When you are in, you are all in.",
+    "sagittarius": "The truth: you make life feel bigger and lighter. Your optimism is not naive. It is a kind of courage.",
+    "capricorn": "The truth: you are the person everyone counts on, and you never make a fuss about it. We see how much you carry.",
+    "aquarius": "The truth: you see what could be better, and you care enough to try. The world needs your kind of different.",
+    "pisces": "The truth: your kindness is the real thing. You feel what others miss, and people are softer because of you."
+  },
+  "clickEmails": [
+    {
+      "id": "click1_week_card",
+      "file": "thedaily4u_january_click1_week_card",
+      "go": "card",
+      "sendHint": "Any Monday or Tuesday in January (a new deck opens every Monday).",
+      "subject": "Three cards are face down. One is yours this week",
+      "subjectOptions": [
+        "Three cards are face down. One is yours this week",
+        "Your card for the week is waiting",
+        "Pick one card. It takes ten seconds"
+      ],
+      "preheader": "A new deck every Monday. Tap one card and see what your week is asking for.",
+      "kicker": "This Week's Card",
+      "headline": "Three cards. One is yours this week.",
+      "paragraphs": [
+        "We laid out three cards for the week ahead. They are face down, and they stay that way until you choose.",
+        "Pick the one that pulls at you. No overthinking. You get one small focus for the week and one thing to try before Sunday.",
+        "A new deck arrives every Monday, so this week's cards are only here for a few days."
+      ],
+      "button": "Turn Over My Card",
+      "ps": "P.S. It is free, it takes about ten seconds, and there is nothing to sign up for."
+    },
+    {
+      "id": "click2_love_weather",
+      "file": "thedaily4u_january_click2_love_weather",
+      "go": "love",
+      "sendHint": "Mid-week, for example Wednesday or Thursday (the gesture changes every Monday).",
+      "subject": "The love weather between your two signs",
+      "subjectOptions": [
+        "The love weather between your two signs",
+        "Warm, breezy, or slow thaw? Check your two signs",
+        "Your sign plus their sign: this week's forecast"
+      ],
+      "preheader": "Pick your sign and theirs. See what the week between you feels like, and one small gesture that helps.",
+      "kicker": "Love Weather",
+      "headline": "What is the weather between you two this week?",
+      "paragraphs": [
+        "Every pair of signs has its own climate. Some run warm and fast. Some need a slow thaw. Some are all breeze and conversation.",
+        "Pick your sign and theirs. A partner, a crush, a best friend, even your mother. Then see the love weather for the two of you.",
+        "You also get one small gesture to try together. It changes every Monday."
+      ],
+      "button": "Check Our Love Weather",
+      "ps": "P.S. This is for reflection and fun, not a verdict on anyone's relationship."
+    },
+    {
+      "id": "click3_gentle_roast",
+      "file": "thedaily4u_january_click3_gentle_roast",
+      "go": "roast",
+      "sendHint": "Any Friday or Saturday in January (a new roast opens every Friday).",
+      "subject": "We roasted your sign. Gently",
+      "subjectOptions": [
+        "We roasted your sign. Gently",
+        "Your sign is in the hot seat this week",
+        "This week's roast is ready (we were nice about it)"
+      ],
+      "preheader": "One loving joke at your sign's expense, plus the nice thing we actually mean. New roast every Friday.",
+      "kicker": "The Gentle Roast",
+      "headline": "We roasted your sign. Gently.",
+      "paragraphs": [
+        "Every month we end the newsletter by gently roasting one sign and offering to do yours next.",
+        "This month we did all twelve. Tap your sign for this week's roast, and stay for the kind thing we say right after, because we mean that part.",
+        "There is a fresh one every Friday. Send it to the Leo in your life. They will pretend not to love it."
+      ],
+      "button": "Roast My Sign",
+      "ps": "P.S. Feeling brave? Read your partner's too."
+    }
+  ]
+}

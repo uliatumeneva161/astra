@@ -1,0 +1,74 @@
+{
+  "id": "2027-01",
+  "built": "2026-12-16T17:57:04.289Z",
+  "siteUrl": "https://thedailyhoroscope4u.com/",
+  "mirrorUrl": "https://all-zodiac-signs.com/thedaily4u/january",
+  "emailLinksCarryMirrorTrigger": true,
+  "files": [
+    {
+      "file": "site/index.html",
+      "bytes": 110976,
+      "sha256": "bcbfc0a6fb70303bfc6910c996aa489e8cf9f4e891490565ddcfcaa49aa87e74"
+    },
+    {
+      "file": "mirror/thedaily4u/january/index.html",
+      "bytes": 111642,
+      "sha256": "3a94c7be8b85422fcd4e3c9883b77512ab90802532055194e00c6c0274e2fdc4"
+    },
+    {
+      "file": "site/sitemap.xml",
+      "bytes": 858,
+      "sha256": "fde18f3f67b17a047af19953179623723f076a755a3111dd78e44d5812f1ebe1"
+    },
+    {
+      "file": "site/robots.txt",
+      "bytes": 77,
+      "sha256": "2605a1897b0d981cdc694b0a1c9d8edbf04eef517dee6228c3e23355dca3fadd"
+    },
+    {
+      "file": "emails/thedaily4u_january.html",
+      "bytes": 44840,
+      "sha256": "e4dcc861a60d102771d6fe51acc737e2adcc791336c59b7ed59e75c9de2f6efa"
+    },
+    {
+      "file": "emails/thedaily4u_january.txt",
+      "bytes": 10520,
+      "sha256": "15efd09bdad916bec730b62aee31b2dd547f7f308e29194d6a6e9021c28a2648"
+    },
+    {
+      "file": "emails/thedaily4u_january_click1_week_card.html",
+      "bytes": 10589,
+      "sha256": "eb072c806aaca9f85eef9a194630f1612d25b0251a0780b9871851d1c2a70e4f"
+    },
+    {
+      "file": "emails/thedaily4u_january_click1_week_card.txt",
+      "bytes": 1795,
+      "sha256": "21cb42a8858dadb50d7eb35e9b4de60ae22e7663b894a3f6a163bd52ff2c48e5"
+    },
+    {
+      "file": "emails/thedaily4u_january_click2_love_weather.html",
+      "bytes": 10652,
+      "sha256": "972326bd7e3b06769f4c65ff0387081efe21ef0a66e76b65a96ef6972fe962c2"
+    },
+    {
+      "file": "emails/thedaily4u_january_click2_love_weather.txt",
+      "bytes": 1870,
+      "sha256": "655a050986e7145ffcfeeab6de363665dc1dc0bdc8123f8d0647da88ac150dac"
+    },
+    {
+      "file": "emails/thedaily4u_january_click3_gentle_roast.html",
+      "bytes": 10594,
+      "sha256": "97fbbf6409317ca8c3e16efa5c8a81b8c9f2fa140ffa21d416810cdcfbe0eb92"
+    },
+    {
+      "file": "emails/thedaily4u_january_click3_gentle_roast.txt",
+      "bytes": 1783,
+      "sha256": "fcc45cbf7323abedb792903c66fadb7f64d99db3de7461cec1618e0f9d845de3"
+    },
+    {
+      "file": "mirror/README-mirror.md",
+      "bytes": 5171,
+      "sha256": "8926043b2f2843fcbf0c69cecf98bceeef08bae4a6ad588fb3d4dd1159912eb4"
+    }
+  ]
+}

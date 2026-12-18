@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "TheDailyHoroscope4U",
+    "domain": "TheDailyHoroscope4U.com",
+    "tagline": "Your daily cosmic check-in for mood, love, timing, and small decisions."
+  },
+  "site": {
+    "origin": "https://thedailyhoroscope4u.com",
+    "hosts": ["thedailyhoroscope4u.com", "www.thedailyhoroscope4u.com"],
+    "paths": ["/", "/index.html"],
+    "legal": [["About", "about.html"], ["Privacy", "privacy.html"], ["Terms", "terms.html"], ["Contact", "contact.html"]]
+  },
+  "mirror": {
+    "origin": "https://all-zodiac-signs.com",
+    "pathPrefix": "/thedaily4u",
+    "legal": [["Privacy", "/privacy"], ["Contacts", "/contacts"], ["Terms of use", "/terms-of-use"]],
+    "azs": {
+      "tagsEnabled": true,
+      "adClient": "ca-pub-4054609897076892",
+      "slots": { "today": "", "week": "", "play": "", "month": "" },
+      "anchor": true,
+      "gtm": "GTM-W49RRXT"
+    },
+    "unitNames": { "today": "AZS-Daily4U-Today", "week": "AZS-Daily4U-Week", "play": "AZS-Daily4U-Play", "month": "AZS-Daily4U-Month" }
+  },
+  "email": {
+    "utm": { "utm_source": "newsletter", "utm_medium": "email" },
+    "mirrorTrigger": true
+  }
+}
